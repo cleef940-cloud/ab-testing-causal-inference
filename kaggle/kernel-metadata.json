@@ -1,0 +1,19 @@
+{
+  "id": "KAGGLE_USERNAME/ab-testing-causal-inference",
+  "title": "A/B Testing and Causal Inference Readout",
+  "code_file": "../notebooks/analysis.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": ["ab-testing", "causal-inference", "experimentation"],
+  "dataset_sources": [
+    "mursideyarkin/mobile-games-ab-testing-cookie-cats",
+    "zhangluyuan/ab-testing",
+    "abdelrahmanrezk7/ab-testing-e-commerce-website"
+  ],
+  "kernel_sources": [],
+  "competition_sources": []
+}
